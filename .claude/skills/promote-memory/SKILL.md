@@ -1,6 +1,6 @@
 ---
 name: promote-memory
-description: Review candidate `[LEARN]` entries in `.claude/state/personal-memory.md` (gitignored) and run them through a five-critic council in parallel: generality, staleness, redundancy, evidence, format. Majority vote (3+ of 5) promotes the entry to MEMORY.md. Use when user says "promote memory", "review my learnings", "what should graduate to MEMORY.md", "five-critic council", or as monthly memory maintenance.
+description: "Review candidate `[LEARN]` entries in `.claude/state/personal-memory.md` (gitignored) and run them through a five-critic council in parallel: generality, staleness, redundancy, evidence, format. Majority vote (3+ of 5) promotes the entry to MEMORY.md. Use when user says \"promote memory\", \"review my learnings\", \"what should graduate to MEMORY.md\", \"five-critic council\", or as monthly memory maintenance."
 author: Claude Code Academic Workflow
 version: 1.0.0
 argument-hint: "[entry-substring or 'all']"
